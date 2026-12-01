@@ -1,0 +1,17 @@
+2026-11-30 11:39:06,330 - INFO - Diabetes model loaded successfully
+2026-11-30 11:41:41,766 - INFO - Diabetes model loaded successfully
+2026-11-30 11:41:49,369 - WARNING - Unauthorized API access attempt
+2026-11-30 11:43:57,677 - INFO - Diabetes model loaded successfully
+2026-11-30 11:44:58,171 - INFO - Diabetes model loaded successfully
+2026-11-30 11:45:05,161 - INFO - Prediction request received
+2026-11-30 11:45:05,200 - INFO - Prediction completed successfully. Role: doctor
+2026-11-30 11:45:44,456 - INFO - Prediction request received
+2026-11-30 11:45:44,473 - INFO - Prediction completed successfully. Role: doctor
+2026-11-30 12:00:45,255 - INFO - Prediction request received
+2026-11-30 12:00:45,257 - INFO - Prediction completed successfully. Role: doctor
+2026-11-30 12:01:05,591 - INFO - Prediction request received
+2026-11-30 12:01:05,593 - INFO - Prediction completed successfully. Role: doctor
+2026-11-30 12:01:07,003 - INFO - Prediction request received
+2026-11-30 12:01:07,004 - INFO - Prediction completed successfully. Role: doctor
+2026-11-30 12:01:18,119 - INFO - Prediction request received
+2026-11-30 12:01:18,120 - INFO - Prediction completed successfully. Role: doctor
